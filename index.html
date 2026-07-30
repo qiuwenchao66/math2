@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>数学二知识图谱</title>
+
+  <!-- MathJax CDN -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$','$'], ['\\(','\\)']] },
+      options: { skipHtmlTags: ['script','noscript','style','textarea','pre'] }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
+  <!-- Cytoscape (本地) -->
+  <script src="lib/cytoscape.min.js"></script>
+
+  <!-- 样式 -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/graph.css" />
+  <link rel="stylesheet" href="css/tree.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="app-header">
+  <div class="header-left">
+    <h1 class="site-title">数学二知识图谱</h1>
+  </div>
+
+  <div class="header-center">
+    <div class="search-wrapper">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="搜索知识点…"
+        autocomplete="off"
+      />
+      <div id="search-results" class="search-dropdown" hidden></div>
+    </div>
+  </div>
+
+  <div class="header-right">
+    <div class="filter-group">
+      <button id="filter-all"      class="filter-btn active" data-subject="all">全部</button>
+      <button id="filter-gaoshu"   class="filter-btn"        data-subject="高等数学">高等数学</button>
+      <button id="filter-xianxing" class="filter-btn"        data-subject="线性代数">线性代数</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== TAB BAR ===== -->
+<nav id="tab-bar">
+  <button class="tab-btn active" data-tab="graph">图谱视图</button>
+  <button class="tab-btn"        data-tab="tree">目录视图</button>
+</nav>
+
+<!-- ===== GRAPH VIEW ===== -->
+<div id="graph-view" class="view-panel active">
+  <!-- Cytoscape 容器 -->
+  <div id="cy"></div>
+
+  <!-- 图谱控制按钮（悬浮左下） -->
+  <div id="graph-controls">
+    <button id="btn-zoom-in"  title="放大">＋</button>
+    <button id="btn-zoom-out" title="缩小">－</button>
+    <button id="btn-fit"      title="适应视图">⊡</button>
+    <button id="btn-layout"   title="切换布局">⟳</button>
+  </div>
+</div>
+
+<!-- ===== TREE VIEW ===== -->
+<div id="tree-view" class="view-panel">
+  <div id="tree-nav">
+    <div id="tree-container"></div>
+  </div>
+  <div id="detail-panel">
+    <div id="detail-content">
+      <p class="detail-placeholder">← 从左侧选择一个知识点</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 图谱侧滑详情 aside ===== -->
+<div id="overlay" class="overlay" hidden></div>
+<aside id="node-detail">
+  <div class="node-detail-header">
+    <span id="node-detail-title">节点详情</span>
+    <button id="node-detail-close" title="关闭">✕</button>
+  </div>
+  <div id="node-detail-body"></div>
+</aside>
+
+<!-- ===== JS 模块 ===== -->
+<script src="config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/detail-panel.js"></script>
+<script src="js/graph-view.js"></script>
+<script src="js/tree-view.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

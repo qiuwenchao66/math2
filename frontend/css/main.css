@@ -1,0 +1,172 @@
+/* ===== CSS 变量 ===== */
+:root {
+  --color-gaoshu:  #e87c2a;
+  --color-xianxing: #3b82f6;
+  --bg:      #0f172a;
+  --surface: #1e293b;
+  --surface2: #263347;
+  --text:    #f1f5f9;
+  --text-muted: #94a3b8;
+  --border:  #334155;
+  --accent:  #6366f1;
+  --danger:  #ef4444;
+  --success: #22c55e;
+  --radius:  8px;
+  --header-h: 60px;
+  --tab-h:    42px;
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+body { background: var(--bg); color: var(--text); overflow: hidden; }
+button { cursor: pointer; border: none; background: none; font: inherit; color: inherit; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* ===== HEADER ===== */
+#app-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--header-h);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+  z-index: 100;
+}
+.header-left  { flex: 0 0 auto; }
+.header-center{ flex: 1 1 auto; display: flex; justify-content: center; }
+.header-right { flex: 0 0 auto; }
+
+.site-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  background: linear-gradient(90deg, var(--color-gaoshu), var(--color-xianxing));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  white-space: nowrap;
+}
+
+/* ===== SEARCH ===== */
+.search-wrapper {
+  position: relative;
+  width: 320px;
+  max-width: 100%;
+}
+#search-input {
+  width: 100%;
+  padding: 8px 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: .9rem;
+  outline: none;
+  transition: border-color .2s;
+}
+#search-input:focus { border-color: var(--accent); }
+#search-input::placeholder { color: var(--text-muted); }
+
+/* 搜索结果下拉 */
+.search-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0; right: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-height: 320px;
+  overflow-y: auto;
+  z-index: 200;
+  box-shadow: 0 8px 24px rgba(0,0,0,.4);
+}
+.search-dropdown[hidden] { display: none; }
+.search-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+  transition: background .15s;
+}
+.search-item:last-child { border-bottom: none; }
+.search-item:hover { background: var(--surface2); }
+.search-item .s-name  { font-size: .9rem; font-weight: 600; }
+.search-item .s-meta  { font-size: .75rem; color: var(--text-muted); margin-top: 2px; }
+.search-empty { padding: 12px 14px; color: var(--text-muted); font-size: .85rem; }
+
+/* ===== FILTER BUTTONS ===== */
+.filter-group { display: flex; gap: 6px; }
+.filter-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: .82rem;
+  transition: all .2s;
+}
+.filter-btn:hover { border-color: var(--text-muted); color: var(--text); }
+.filter-btn.active[data-subject="all"]      { background: var(--accent);         border-color: var(--accent);         color: #fff; }
+.filter-btn.active[data-subject="高等数学"] { background: var(--color-gaoshu);    border-color: var(--color-gaoshu);   color: #fff; }
+.filter-btn.active[data-subject="线性代数"] { background: var(--color-xianxing);  border-color: var(--color-xianxing); color: #fff; }
+
+/* ===== TAB BAR ===== */
+#tab-bar {
+  position: fixed;
+  top: var(--header-h);
+  left: 0; right: 0;
+  height: var(--tab-h);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 4px;
+  z-index: 90;
+}
+.tab-btn {
+  padding: 6px 18px;
+  border-radius: 6px 6px 0 0;
+  font-size: .88rem;
+  color: var(--text-muted);
+  border-bottom: 2px solid transparent;
+  transition: all .2s;
+}
+.tab-btn:hover  { color: var(--text); }
+.tab-btn.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+
+/* ===== VIEW PANELS ===== */
+.view-panel {
+  position: fixed;
+  top: calc(var(--header-h) + var(--tab-h));
+  left: 0; right: 0;
+  bottom: 0;
+  display: none;
+}
+.view-panel.active { display: flex; }
+
+/* ===== OVERLAY ===== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.5);
+  z-index: 150;
+}
+.overlay[hidden] { display: none; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+  .header-center { display: none; }
+  .site-title    { font-size: .95rem; }
+  .filter-btn    { padding: 4px 10px; font-size: .75rem; }
+}

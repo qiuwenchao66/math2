@@ -1,0 +1,2555 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "name": "函数",
+      "full_name": "函数的概念与性质",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": null,
+      "node_type": "chapter",
+      "description": "函数是数学分析的基础，包括定义域、值域、单调性、奇偶性、周期性等基本性质。",
+      "formula": null,
+      "exam_weight": 3,
+      "difficulty": 1,
+      "notes": "注意复合函数定义域的求法，奇偶性判断要验证定义域关于原点对称。",
+      "tags": [
+        "基础",
+        "性质",
+        "定义域"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "极限定义",
+      "full_name": "数列与函数极限的定义",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "极限定义",
+      "node_type": "concept",
+      "description": "极限是微积分的核心概念，包括数列极限(ε-N)和函数极限(ε-δ)的精确定义。",
+      "formula": "\\lim_{x \\to x_0} f(x) = A",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "用定义证明极限时需找到δ与ε的关系，考研较少直接考定义证明。",
+      "tags": [
+        "定义",
+        "ε-δ",
+        "数列极限"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "极限运算法则",
+      "full_name": "极限的四则运算法则",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "极限运算",
+      "node_type": "theorem",
+      "description": "极限的加减乘除运算法则，要求各极限存在且分母极限不为零。",
+      "formula": "\\lim[f(x)\\pm g(x)] = \\lim f(x) \\pm \\lim g(x)",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "注意使用四则运算法则的前提：各极限必须存在，避免0/0或∞-∞等不定式直接套用。",
+      "tags": [
+        "运算",
+        "法则",
+        "四则运算"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "夹逼定理",
+      "full_name": "夹逼准则",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "极限存在准则",
+      "node_type": "theorem",
+      "description": "若f(x)≤g(x)≤h(x)且f,h极限相同，则g的极限也等于该值，常用于求n项和的极限。",
+      "formula": "f(x) \\leq g(x) \\leq h(x), \\lim f = \\lim h = A \\Rightarrow \\lim g = A",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "常用于n项和型极限，关键是构造上下界，通常放缩后求和。",
+      "tags": [
+        "准则",
+        "放缩",
+        "n项和"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "单调有界准则",
+      "full_name": "单调有界收敛准则",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "极限存在准则",
+      "node_type": "theorem",
+      "description": "单调有界数列必有极限，常用于递推数列极限的存在性证明。",
+      "formula": null,
+      "exam_weight": 3,
+      "difficulty": 3,
+      "notes": "先用数学归纳法证单调有界，再设极限为A解方程求具体值。",
+      "tags": [
+        "准则",
+        "递推数列",
+        "存在性"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "两个重要极限",
+      "full_name": "两个重要极限公式",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "重要极限",
+      "node_type": "formula",
+      "description": "sin(x)/x→1(x→0)和(1+1/x)^x→e(x→∞)是两个基础且高频的极限结果。",
+      "formula": "\\lim_{x\\to 0}\\frac{\\sin x}{x}=1,\\quad \\lim_{x\\to\\infty}\\left(1+\\frac{1}{x}\\right)^x=e",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "第二个重要极限的变形：lim(1+u)^(1/u)=e，u→0时适用。注意凑出标准形式。",
+      "tags": [
+        "重要极限",
+        "sinx/x",
+        "自然常数e"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "无穷小比较",
+      "full_name": "无穷小的阶与比较",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "无穷小",
+      "node_type": "concept",
+      "description": "通过两无穷小之比的极限判断同阶、高阶、低阶及等价无穷小关系。",
+      "formula": "x\\to 0: \\sin x\\sim x,\\ 1-\\cos x\\sim\\frac{x^2}{2},\\ \\tan x\\sim x",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "等价无穷小替换只能用于乘除因子，不能直接用于加减项。常见等价无穷小要熟记。",
+      "tags": [
+        "无穷小",
+        "等价替换",
+        "阶"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "连续性",
+      "full_name": "函数的连续性",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "连续性",
+      "node_type": "concept",
+      "description": "函数在一点连续要求极限存在、函数值存在且相等，连续函数具有介值定理等重要性质。",
+      "formula": "\\lim_{x\\to x_0}f(x)=f(x_0)",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "闭区间上连续函数满足最值定理和介值定理，常用于证明方程有根。",
+      "tags": [
+        "连续",
+        "介值定理",
+        "最值定理"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "间断点",
+      "full_name": "函数间断点的分类",
+      "subject": "高等数学",
+      "category": "函数极限与连续",
+      "subcategory": "间断点",
+      "node_type": "concept",
+      "description": "间断点分为第一类（可去间断点、跳跃间断点）和第二类（无穷间断点、振荡间断点）。",
+      "formula": null,
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "判断间断点类型：先求左右极限，再与函数值比较。可去间断点左右极限相等但不等于函数值。",
+      "tags": [
+        "间断点",
+        "可去间断点",
+        "跳跃间断点"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "导数定义",
+      "full_name": "导数的定义与几何意义",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "导数定义",
+      "node_type": "concept",
+      "description": "导数是函数在某点处的瞬时变化率，几何上表示曲线在该点切线的斜率。",
+      "formula": "f'(x_0)=\\lim_{\\Delta x\\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "用定义求导时注意分母必须是Δx，分段函数在分段点处必须用定义。",
+      "tags": [
+        "导数",
+        "定义",
+        "切线"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "求导法则",
+      "full_name": "基本求导法则与公式",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "求导法则",
+      "node_type": "formula",
+      "description": "包括和差积商求导法则及基本初等函数导数公式表，是求导的基本工具。",
+      "formula": "(uv)'=u'v+uv',\\quad (u/v)'=\\frac{u'v-uv'}{v^2}",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "商的求导法则容易出错，分子顺序是(u'v - uv')，分母是v²。",
+      "tags": [
+        "求导",
+        "法则",
+        "公式"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "链式法则",
+      "full_name": "复合函数求导的链式法则",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "求导法则",
+      "node_type": "theorem",
+      "description": "复合函数的导数等于外函数对中间变量的导数乘以中间变量对自变量的导数。",
+      "formula": "\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "多层复合函数逐层求导，由外到内。参数方程求导也用到链式思想。",
+      "tags": [
+        "链式法则",
+        "复合函数",
+        "求导"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "隐函数求导",
+      "full_name": "隐函数的求导法",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "求导方法",
+      "node_type": "method",
+      "description": "对方程F(x,y)=0两边关于x求导，将y视为x的函数，利用链式法则求y'。",
+      "formula": "F(x,y)=0 \\Rightarrow y'=-\\frac{F_x}{F_y}",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "两种方法：直接对方程两边求导或用公式y'=-Fx/Fy，后者在多元函数中更系统。",
+      "tags": [
+        "隐函数",
+        "求导",
+        "方程"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "高阶导数",
+      "full_name": "高阶导数的计算",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "高阶导数",
+      "node_type": "concept",
+      "description": "n阶导数是对函数反复求导n次，莱布尼茨公式用于计算两函数乘积的n阶导数。",
+      "formula": "(uv)^{(n)}=\\sum_{k=0}^{n}C_n^k u^{(k)}v^{(n-k)}",
+      "exam_weight": 3,
+      "difficulty": 3,
+      "notes": "常用方法：找规律归纳、泰勒展开比系数。莱布尼茨公式选择其中一个函数高阶导简单的。",
+      "tags": [
+        "高阶导数",
+        "莱布尼茨",
+        "n阶"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "微分",
+      "full_name": "微分的定义与运算",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "微分",
+      "node_type": "concept",
+      "description": "微分dy=f'(x)dx是函数增量的线性主部，微分与导数的关系：dy/dx=f'(x)。",
+      "formula": "dy = f'(x)dx",
+      "exam_weight": 3,
+      "difficulty": 2,
+      "notes": "微分形式不变性：无论y是自变量还是中间变量，dy=f'(u)du形式相同。",
+      "tags": [
+        "微分",
+        "线性近似",
+        "微分形式不变性"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "罗尔定理",
+      "full_name": "罗尔中值定理",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "微分中值定理",
+      "node_type": "theorem",
+      "description": "若函数在[a,b]连续、(a,b)可导且f(a)=f(b)，则存在ξ∈(a,b)使f'(ξ)=0。",
+      "formula": "\\exists\\xi\\in(a,b): f'(\\xi)=0",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "用于证明导函数零点存在性，常结合构造辅助函数使用。",
+      "tags": [
+        "中值定理",
+        "罗尔",
+        "零点"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "拉格朗日中值定理",
+      "full_name": "拉格朗日微分中值定理",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "微分中值定理",
+      "node_type": "theorem",
+      "description": "函数在[a,b]连续、(a,b)可导，则存在ξ使得f(b)-f(a)=f'(ξ)(b-a)。",
+      "formula": "f(b)-f(a)=f'(\\xi)(b-a)",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "是罗尔定理的推广，常用于不等式证明和估计函数值。",
+      "tags": [
+        "中值定理",
+        "拉格朗日",
+        "有限增量"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "柯西中值定理",
+      "full_name": "柯西微分中值定理",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "微分中值定理",
+      "node_type": "theorem",
+      "description": "两函数在[a,b]满足条件时，存在ξ使[f(b)-f(a)]/[g(b)-g(a)]=f'(ξ)/g'(ξ)。",
+      "formula": "\\frac{f(b)-f(a)}{g(b)-g(a)}=\\frac{f'(\\xi)}{g'(\\xi)}",
+      "exam_weight": 3,
+      "difficulty": 4,
+      "notes": "是洛必达法则的理论基础，考研直接考的较少，但作为证明工具很重要。",
+      "tags": [
+        "中值定理",
+        "柯西",
+        "证明"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "洛必达法则",
+      "full_name": "洛必达法则",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "极限计算",
+      "node_type": "method",
+      "description": "对0/0或∞/∞型不定式，可以对分子分母分别求导后再求极限。",
+      "formula": "\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "使用前必须是0/0或∞/∞型，其他类型需先变形。若导数之比极限不存在不代表原极限不存在。",
+      "tags": [
+        "洛必达",
+        "不定式",
+        "极限计算"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "泰勒公式",
+      "full_name": "泰勒公式与麦克劳林公式",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "泰勒展开",
+      "node_type": "formula",
+      "description": "用多项式近似表示函数，带皮亚诺余项常用于极限计算，带拉格朗日余项用于误差估计。",
+      "formula": "f(x)=\\sum_{k=0}^n\\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+R_n(x)",
+      "exam_weight": 5,
+      "difficulty": 4,
+      "notes": "必须熟记e^x, sinx, cosx, ln(1+x), (1+x)^α的展开式。用于极限时选取合适的阶数。",
+      "tags": [
+        "泰勒",
+        "麦克劳林",
+        "展开式",
+        "近似"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "单调性",
+      "full_name": "函数单调性的判断",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "函数性态",
+      "node_type": "concept",
+      "description": "f'(x)>0区间上单调递增，f'(x)<0区间上单调递减，导数为零的点可能是极值点。",
+      "formula": "f'(x)>0\\Rightarrow f\\text{ 单调递增}",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "求单调区间先求导，解不等式，注意定义域的限制。",
+      "tags": [
+        "单调性",
+        "导数",
+        "递增递减"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "极值",
+      "full_name": "函数极值的求法",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "函数性态",
+      "node_type": "concept",
+      "description": "极值是函数局部最大或最小值，通过一阶导数变号或二阶导数符号判断。",
+      "formula": "f'(x_0)=0, f''(x_0)>0\\Rightarrow x_0\\text{ 为极小值点}",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "极值点必须是驻点或不可导点，但驻点不一定是极值点（如x=0对y=x³）。",
+      "tags": [
+        "极值",
+        "驻点",
+        "极大值",
+        "极小值"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "最值",
+      "full_name": "函数最大值与最小值",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "函数性态",
+      "node_type": "concept",
+      "description": "闭区间上连续函数必有最大最小值，比较驻点、不可导点及端点处的函数值。",
+      "formula": null,
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "实际问题中若只有一个极值且在开区间内，则该极值就是最值。",
+      "tags": [
+        "最值",
+        "闭区间",
+        "应用"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "凹凸性",
+      "full_name": "函数的凹凸性",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "函数性态",
+      "node_type": "concept",
+      "description": "f''(x)>0曲线为凹（下凸），f''(x)<0曲线为凸（上凸），凹凸分界点为拐点。",
+      "formula": "f''(x)>0 \\Rightarrow \\text{曲线为凹}",
+      "exam_weight": 3,
+      "difficulty": 2,
+      "notes": "注意凹凸性的定义：弦在弧上方为凸，弦在弧下方为凹（与直觉相反的定义在不同教材中可能不同）。",
+      "tags": [
+        "凹凸性",
+        "二阶导数",
+        "曲线形状"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "拐点",
+      "full_name": "曲线的拐点",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "函数性态",
+      "node_type": "concept",
+      "description": "拐点是曲线凹凸性改变的点，在拐点处f''=0或f''不存在，且两侧f''异号。",
+      "formula": null,
+      "exam_weight": 3,
+      "difficulty": 2,
+      "notes": "拐点是曲线上的点(x₀, f(x₀))，不仅是x坐标，必须f''在两侧变号。",
+      "tags": [
+        "拐点",
+        "凹凸性",
+        "二阶导数"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "渐近线",
+      "full_name": "曲线的渐近线",
+      "subject": "高等数学",
+      "category": "导数与微分",
+      "subcategory": "函数性态",
+      "node_type": "concept",
+      "description": "渐近线分为水平渐近线、垂直渐近线和斜渐近线，通过极限求得。",
+      "formula": "y=kx+b,\\ k=\\lim_{x\\to\\infty}\\frac{f(x)}{x},\\ b=\\lim_{x\\to\\infty}[f(x)-kx]",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "垂直渐近线在无定义点或极限为无穷处，斜渐近线要先求k再求b，k=0时退化为水平渐近线。",
+      "tags": [
+        "渐近线",
+        "水平",
+        "垂直",
+        "斜渐近线"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "不定积分",
+      "full_name": "不定积分的概念与性质",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "不定积分",
+      "node_type": "concept",
+      "description": "不定积分是导数的逆运算，∫f(x)dx=F(x)+C，其中F'(x)=f(x)。",
+      "formula": "\\int f(x)dx = F(x)+C",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "基本积分公式必须熟练掌握，积分结果要加常数C。",
+      "tags": [
+        "不定积分",
+        "原函数",
+        "积分常数"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "换元法",
+      "full_name": "不定积分换元积分法",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "积分方法",
+      "node_type": "method",
+      "description": "第一换元法（凑微分）和第二换元法（三角代换、根式代换）是主要的换元积分手段。",
+      "formula": "\\int f[g(x)]g'(x)dx = \\int f(u)du\\big|_{u=g(x)}",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "凑微分是最常用的，第二换元法常用：含√(a²-x²)用x=a sinθ，含√(x²+a²)用x=a tanθ。",
+      "tags": [
+        "换元法",
+        "凑微分",
+        "三角代换"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "分部积分",
+      "full_name": "分部积分法",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "积分方法",
+      "node_type": "method",
+      "description": "∫u dv = uv - ∫v du，适用于两类不同函数乘积的积分。",
+      "formula": "\\int u\\,dv = uv - \\int v\\,du",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "选u的顺序：反对幂指三（反三角、对数、幂函数、指数、三角）。出现循环时联立方程求解。",
+      "tags": [
+        "分部积分",
+        "积分方法",
+        "循环积分"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "有理函数积分",
+      "full_name": "有理函数的积分",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "积分方法",
+      "node_type": "method",
+      "description": "通过部分分数分解将有理函数化为简单分式之和再积分。",
+      "formula": "\\frac{P(x)}{Q(x)} = \\sum \\frac{A_i}{(x-a_i)^k} + \\cdots",
+      "exam_weight": 3,
+      "difficulty": 4,
+      "notes": "先检查是否为假分式（若是先做多项式除法），再分解分母为一次和二次因式。",
+      "tags": [
+        "有理函数",
+        "部分分数",
+        "积分"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "定积分",
+      "full_name": "定积分的概念与性质",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "定积分",
+      "node_type": "concept",
+      "description": "定积分是黎曼和的极限，表示曲线下方的有向面积，具有线性性、区间可加性等性质。",
+      "formula": "\\int_a^b f(x)dx = \\lim_{\\lambda\\to 0}\\sum_{i=1}^n f(\\xi_i)\\Delta x_i",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "定积分结果是数，注意奇偶函数在对称区间上的定积分简化技巧。",
+      "tags": [
+        "定积分",
+        "黎曼和",
+        "性质"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "N-L公式",
+      "full_name": "牛顿-莱布尼茨公式",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "定积分",
+      "node_type": "formula",
+      "description": "若F'(x)=f(x)，则∫[a,b]f(x)dx=F(b)-F(a)，是微积分基本定理。",
+      "formula": "\\int_a^b f(x)dx = F(b)-F(a)",
+      "exam_weight": 5,
+      "difficulty": 1,
+      "notes": "微积分基本定理，连接微分与积分。计算定积分时先求原函数再代入上下限。",
+      "tags": [
+        "牛顿莱布尼茨",
+        "微积分基本定理",
+        "计算"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "定积分性质",
+      "full_name": "定积分的计算性质",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "定积分",
+      "node_type": "theorem",
+      "description": "包括奇偶函数积分、区间可加性、比较定理、积分中值定理等。",
+      "formula": "\\int_{-a}^a f(x)dx = 0\\ (f\\text{为奇}),\\ 2\\int_0^a f(x)dx\\ (f\\text{为偶})",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "华里士公式（点火公式）要掌握：∫[0,π/2]sinⁿx dx的递推公式。",
+      "tags": [
+        "定积分性质",
+        "奇偶函数",
+        "华里士公式"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "变上限积分",
+      "full_name": "变上限积分函数及其导数",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "定积分",
+      "node_type": "concept",
+      "description": "F(x)=∫[a,x]f(t)dt是连续函数f的一个原函数，F'(x)=f(x)。",
+      "formula": "\\frac{d}{dx}\\int_a^{x}f(t)dt = f(x)",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "复合情形：d/dx∫[a,φ(x)]f(t)dt = f(φ(x))·φ'(x)。常用于求极限（与洛必达结合）。",
+      "tags": [
+        "变上限积分",
+        "原函数",
+        "微积分基本定理"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "反常积分",
+      "full_name": "反常积分（广义积分）",
+      "subject": "高等数学",
+      "category": "积分",
+      "subcategory": "反常积分",
+      "node_type": "concept",
+      "description": "无穷限积分和无界函数积分统称反常积分，通过极限定义其收敛性。",
+      "formula": "\\int_a^{+\\infty}f(x)dx=\\lim_{b\\to+\\infty}\\int_a^b f(x)dx",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "p积分：∫[1,+∞)x⁻ᵖdx，p>1收敛，p≤1发散；∫[0,1]x⁻ᵖdx，p<1收敛，p≥1发散。",
+      "tags": [
+        "反常积分",
+        "收敛",
+        "p积分"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "偏导数",
+      "full_name": "多元函数偏导数",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "偏导数",
+      "node_type": "concept",
+      "description": "偏导数是多元函数对某一变量的导数，其他变量视为常数。",
+      "formula": "f_x=\\frac{\\partial f}{\\partial x}=\\lim_{\\Delta x\\to 0}\\frac{f(x+\\Delta x,y)-f(x,y)}{\\Delta x}",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "混合偏导数在连续条件下与求导顺序无关：fxy=fyx。",
+      "tags": [
+        "偏导数",
+        "多元函数",
+        "偏微分"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "全微分",
+      "full_name": "多元函数全微分",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "全微分",
+      "node_type": "concept",
+      "description": "全微分dz=fx·dx+fy·dy，全微分存在则偏导存在，但反之不然。",
+      "formula": "dz = \\frac{\\partial z}{\\partial x}dx + \\frac{\\partial z}{\\partial y}dy",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "可微的充分条件：偏导数连续。全微分与偏导数的关系是考研重要考点。",
+      "tags": [
+        "全微分",
+        "可微",
+        "偏导数"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "多元链式法则",
+      "full_name": "多元复合函数求导链式法则",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "偏导数",
+      "node_type": "theorem",
+      "description": "多元复合函数的偏导数等于各中间变量偏导之和，形成树形求导结构。",
+      "formula": "\\frac{\\partial z}{\\partial t}=\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial t}+\\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial t}",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "画出复合关系树形图，沿每条路径相乘，所有路径相加。",
+      "tags": [
+        "链式法则",
+        "多元函数",
+        "复合函数"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "隐函数定理",
+      "full_name": "多元隐函数求导定理",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "偏导数",
+      "node_type": "theorem",
+      "description": "由方程F(x,y)=0或F(x,y,z)=0确定的隐函数，其偏导数由全导数公式给出。",
+      "formula": "\\frac{dy}{dx}=-\\frac{F_x}{F_y},\\quad\\frac{\\partial z}{\\partial x}=-\\frac{F_x}{F_z}",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "注意分母不为零的条件，即Fy≠0或Fz≠0。",
+      "tags": [
+        "隐函数",
+        "多元",
+        "偏导数"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "二元极值",
+      "full_name": "二元函数极值",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "极值",
+      "node_type": "concept",
+      "description": "二元函数极值通过二阶偏导数构成的Hessian矩阵行列式判别。",
+      "formula": "A=f_{xx},B=f_{xy},C=f_{yy},\\ \\Delta=AC-B^2",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "Δ>0且A>0为极小值，Δ>0且A<0为极大值，Δ<0非极值，Δ=0无法判断。",
+      "tags": [
+        "二元极值",
+        "Hessian",
+        "判别法"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "拉格朗日乘数法",
+      "full_name": "条件极值与拉格朗日乘数法",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "极值",
+      "node_type": "method",
+      "description": "求约束条件g(x,y)=0下f(x,y)的极值，构造L=f+λg，令各偏导为零联立求解。",
+      "formula": "L=f(x,y)+\\lambda g(x,y)",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "适用于有等式约束的最优化问题，λ为拉格朗日乘子，不需要求其具体意义。",
+      "tags": [
+        "拉格朗日乘数",
+        "条件极值",
+        "约束优化"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "二重积分",
+      "full_name": "二重积分的概念与计算",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "二重积分",
+      "node_type": "concept",
+      "description": "二重积分化为累次积分计算，关键是确定积分区域和积分顺序。",
+      "formula": "\\iint_D f(x,y)d\\sigma = \\int_a^b dx\\int_{y_1(x)}^{y_2(x)} f(x,y)dy",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "先画积分区域图形，再决定先积x还是先积y。利用奇偶性和对称性简化计算。",
+      "tags": [
+        "二重积分",
+        "累次积分",
+        "积分区域"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "积分换序",
+      "full_name": "二重积分交换积分次序",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "二重积分",
+      "node_type": "method",
+      "description": "通过画积分区域图形，将先x后y的积分改为先y后x，或反之。",
+      "formula": null,
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "换序时画图是关键，先写出积分区域D的不等式描述，再改变积分次序。",
+      "tags": [
+        "积分换序",
+        "二重积分",
+        "累次积分"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "极坐标变换",
+      "full_name": "二重积分的极坐标变换",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "二重积分",
+      "node_type": "method",
+      "description": "将直角坐标二重积分化为极坐标，需乘以雅可比行列式r，即dxdy=r dr dθ。",
+      "formula": "\\iint_D f(x,y)dxdy = \\int_\\alpha^\\beta d\\theta\\int_{r_1}^{r_2} f(r\\cos\\theta,r\\sin\\theta)r\\,dr",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "适用于圆形、扇形区域或被积函数含x²+y²的情形。注意雅可比因子r不要漏掉。",
+      "tags": [
+        "极坐标",
+        "二重积分",
+        "变量代换"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "曲线弧长",
+      "full_name": "平面曲线的弧长",
+      "subject": "高等数学",
+      "category": "多元函数",
+      "subcategory": "弧长",
+      "node_type": "formula",
+      "description": "曲线弧长公式：直角坐标、参数方程、极坐标形式各有对应公式。",
+      "formula": "L=\\int_a^b\\sqrt{1+[f'(x)]^2}dx",
+      "exam_weight": 3,
+      "difficulty": 3,
+      "notes": "参数方程弧长：L=∫√(x'²+y'²)dt。注意开根号后的化简。",
+      "tags": [
+        "弧长",
+        "积分应用",
+        "曲线"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "可分离变量",
+      "full_name": "可分离变量的微分方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "一阶方程",
+      "node_type": "method",
+      "description": "形如g(y)dy=f(x)dx的方程，两边分别积分即可求解。",
+      "formula": "\\frac{dy}{dx}=f(x)g(y)\\Rightarrow\\int\\frac{dy}{g(y)}=\\int f(x)dx",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "注意g(y)=0的情况（可能是奇解），分离变量时检查除数不为零的条件。",
+      "tags": [
+        "可分离变量",
+        "一阶方程",
+        "分离积分"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "一阶线性方程",
+      "full_name": "一阶线性微分方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "一阶方程",
+      "node_type": "method",
+      "description": "y'+P(x)y=Q(x)的通解由常数变易法给出，含积分因子e^∫P(x)dx。",
+      "formula": "y=e^{-\\int P dx}\\left(\\int Q e^{\\int P dx}dx+C\\right)",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "公式直接套用，注意积分因子e^∫Pdx。Q(x)=0时为齐次方程，Q(x)≠0为非齐次。",
+      "tags": [
+        "一阶线性",
+        "积分因子",
+        "常数变易法"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "伯努利方程",
+      "full_name": "伯努利微分方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "一阶方程",
+      "node_type": "method",
+      "description": "y'+P(x)y=Q(x)yⁿ，令z=y^(1-n)化为一阶线性方程。",
+      "formula": "z'+（1-n)P(x)z=(1-n)Q(x),\\ z=y^{1-n}",
+      "exam_weight": 3,
+      "difficulty": 4,
+      "notes": "关键是换元z=y^(1-n)，换元后变为标准的一阶线性方程。",
+      "tags": [
+        "伯努利方程",
+        "换元",
+        "一阶方程"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "二阶齐次",
+      "full_name": "二阶常系数齐次线性方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "二阶方程",
+      "node_type": "method",
+      "description": "y''+py'+qy=0，通过特征方程r²+pr+q=0的根确定通解形式。",
+      "formula": "r^2+pr+q=0",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "三种情形：两实根y=C₁e^r₁x+C₂e^r₂x；重根y=(C₁+C₂x)e^rx；共轭复根y=e^αx(C₁cosβx+C₂sinβx)。",
+      "tags": [
+        "二阶齐次",
+        "特征方程",
+        "通解"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "二阶非齐次",
+      "full_name": "二阶常系数非齐次线性方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "二阶方程",
+      "node_type": "method",
+      "description": "y''+py'+qy=f(x)，通解=对应齐次通解+非齐次特解，特解用待定系数法求。",
+      "formula": "y = Y(x) + y^*(x)",
+      "exam_weight": 5,
+      "difficulty": 4,
+      "notes": "f(x)=e^λx·Pm(x)时，特解形式为x^k·e^λx·Qm(x)，k取决于λ是否为特征根。",
+      "tags": [
+        "二阶非齐次",
+        "待定系数法",
+        "特解"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "特征方程法",
+      "full_name": "特征方程求解法",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "二阶方程",
+      "node_type": "method",
+      "description": "将微分方程转化为代数特征方程，根据特征根类型写出通解。",
+      "formula": null,
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "特征根的三种情况对应三种通解形式，必须熟练掌握。",
+      "tags": [
+        "特征方程",
+        "通解",
+        "特征根"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "欧拉方程",
+      "full_name": "欧拉微分方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "特殊方程",
+      "node_type": "method",
+      "description": "x²y''+pxy'+qy=f(x)，令x=e^t（或t=ln x）化为常系数方程。",
+      "formula": "x=e^t\\Rightarrow x^2y''=D(D-1)y",
+      "exam_weight": 3,
+      "difficulty": 4,
+      "notes": "换元后D=d/dt，原方程化为关于t的常系数方程，解出后再换回x。",
+      "tags": [
+        "欧拉方程",
+        "变量代换",
+        "微分方程"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "全微分方程",
+      "full_name": "全微分方程",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "特殊方程",
+      "node_type": "concept",
+      "description": "P(x,y)dx+Q(x,y)dy=0，若∂P/∂y=∂Q/∂x则为全微分方程，存在势函数u满足du=0。",
+      "formula": "\\frac{\\partial P}{\\partial y}=\\frac{\\partial Q}{\\partial x}",
+      "exam_weight": 3,
+      "difficulty": 4,
+      "notes": "验证条件后，用偏积分法或凑微分法找势函数u(x,y)，通解为u(x,y)=C。",
+      "tags": [
+        "全微分方程",
+        "势函数",
+        "恰当方程"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "积分因子",
+      "full_name": "积分因子法",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "特殊方程",
+      "node_type": "method",
+      "description": "对非全微分方程，乘以适当的积分因子μ使之变为全微分方程。",
+      "formula": "\\mu P dx + \\mu Q dy = 0\\text{ 为全微分}",
+      "exam_weight": 2,
+      "difficulty": 5,
+      "notes": "积分因子只与x有关时：dμ/μ=(Py-Qx)/Q dx；只与y有关时类似。考研较少直接考。",
+      "tags": [
+        "积分因子",
+        "全微分",
+        "一阶方程"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "解的存在唯一性",
+      "full_name": "微分方程解的存在唯一性定理",
+      "subject": "高等数学",
+      "category": "微分方程",
+      "subcategory": "理论",
+      "node_type": "theorem",
+      "description": "在一定连续性条件下，初值问题y'=f(x,y), y(x₀)=y₀有唯一解存在。",
+      "formula": null,
+      "exam_weight": 2,
+      "difficulty": 3,
+      "notes": "考研对此定理要了解其条件（f连续且关于y满足Lipschitz条件），不要求深入证明。",
+      "tags": [
+        "存在唯一性",
+        "初值问题",
+        "理论"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "行列式定义",
+      "full_name": "n阶行列式的定义",
+      "subject": "线性代数",
+      "category": "行列式",
+      "subcategory": null,
+      "node_type": "chapter",
+      "description": "行列式是方阵的一个数值特征，n阶行列式由n!项的代数和定义。",
+      "formula": "|A|=\\sum(-1)^{\\tau}a_{1p_1}a_{2p_2}\\cdots a_{np_n}",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "低阶行列式（2、3阶）用对角线法则，高阶用性质化简。",
+      "tags": [
+        "行列式",
+        "定义",
+        "基础"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "行列式性质",
+      "full_name": "行列式的基本性质",
+      "subject": "线性代数",
+      "category": "行列式",
+      "subcategory": "性质",
+      "node_type": "theorem",
+      "description": "行列式的线性性、转置不变、倍加变换等七大性质。",
+      "formula": "|A^T|=|A|,\\; |kA|=k^n|A|",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "计算高阶行列式必用性质化简，常见方法是化为上（下）三角。",
+      "tags": [
+        "行列式",
+        "性质",
+        "化简"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "展开定理",
+      "full_name": "行列式按行（列）展开定理",
+      "subject": "线性代数",
+      "category": "行列式",
+      "subcategory": "展开",
+      "node_type": "theorem",
+      "description": "行列式按任一行或列展开，等于该行列元素与其代数余子式之积之和。",
+      "formula": "|A|=\\sum_{j=1}^n a_{ij}A_{ij}",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "选择0元素多的行或列展开可简化计算。",
+      "tags": [
+        "展开",
+        "代数余子式",
+        "行列式"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "克莱姆法则",
+      "full_name": "克莱姆法则",
+      "subject": "线性代数",
+      "category": "行列式",
+      "subcategory": "应用",
+      "node_type": "theorem",
+      "description": "n元线性方程组，当系数行列式D不为0时有唯一解xi=Di/D。",
+      "formula": "x_i=D_i/D,\\; D\\neq 0",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "仅适用于方程个数=未知数个数且D非零的情形。",
+      "tags": [
+        "克莱姆",
+        "方程组",
+        "唯一解"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "矩阵运算",
+      "full_name": "矩阵的基本运算",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": null,
+      "node_type": "chapter",
+      "description": "矩阵加法、数乘、乘法及其运算规律，注意矩阵乘法不满足交换律。",
+      "formula": "(AB)C=A(BC),\\; (A+B)C=AC+BC",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "矩阵乘法一般不满足交换律，即AB可能不等于BA。",
+      "tags": [
+        "矩阵",
+        "运算",
+        "乘法"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "逆矩阵",
+      "full_name": "逆矩阵的概念与求法",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": "逆矩阵",
+      "node_type": "concept",
+      "description": "方阵A可逆当且仅当|A|不为0，A的逆等于A*除以|A|。",
+      "formula": "A^{-1}=A^*/|A|",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "求逆矩阵的方法：伴随矩阵法、初等变换法。",
+      "tags": [
+        "逆矩阵",
+        "伴随矩阵",
+        "初等变换"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "初等变换",
+      "full_name": "矩阵的初等变换",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": "初等变换",
+      "node_type": "method",
+      "description": "行（列）初等变换不改变矩阵的秩，用于化简矩阵和求逆。",
+      "formula": null,
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "三种初等行变换：交换两行、某行乘非零常数、某行加另一行的k倍。",
+      "tags": [
+        "初等变换",
+        "化简",
+        "秩"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "矩阵的秩",
+      "full_name": "矩阵的秩",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": "秩",
+      "node_type": "concept",
+      "description": "矩阵最高阶非零子式的阶数，等于行阶梯形中非零行的行数。",
+      "formula": "r(A)=\\text{非零行数}",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "求秩用初等变换化行阶梯形，非零行数即为秩。",
+      "tags": [
+        "秩",
+        "阶梯形",
+        "非零子式"
+      ]
+    },
+    {
+      "id": 64,
+      "name": "分块矩阵",
+      "full_name": "分块矩阵",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": "分块",
+      "node_type": "method",
+      "description": "将大矩阵分成若干子块，利用分块结构简化运算。",
+      "formula": null,
+      "exam_weight": 3,
+      "difficulty": 3,
+      "notes": "分块对角阵的逆等于各块的逆构成的分块对角阵。",
+      "tags": [
+        "分块矩阵",
+        "化简",
+        "分块对角"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "伴随矩阵",
+      "full_name": "伴随矩阵",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": "伴随",
+      "node_type": "concept",
+      "description": "A*是A的代数余子式构成的矩阵的转置，AA*=A*A=|A|E。",
+      "formula": "AA^*=A^*A=|A|E",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "关键公式：|A*|=|A|^(n-1)，(A*)*=|A|^(n-2)A。",
+      "tags": [
+        "伴随矩阵",
+        "代数余子式",
+        "公式"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "矩阵方程",
+      "full_name": "矩阵方程的求解",
+      "subject": "线性代数",
+      "category": "矩阵",
+      "subcategory": "应用",
+      "node_type": "method",
+      "description": "利用逆矩阵解矩阵方程AX=B，X=A逆乘B（A可逆时）。",
+      "formula": "AX=B\\Rightarrow X=A^{-1}B",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "常见形式：AX=B, XA=B, AXB=C，分别左乘或右乘逆矩阵。",
+      "tags": [
+        "矩阵方程",
+        "逆矩阵",
+        "求解"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "线性相关性",
+      "full_name": "向量组的线性相关性",
+      "subject": "线性代数",
+      "category": "向量组",
+      "subcategory": null,
+      "node_type": "chapter",
+      "description": "向量组线性相关当且仅当存在不全为零的系数使线性组合为零向量。",
+      "formula": "k_1\\alpha_1+\\cdots+k_n\\alpha_n=0,\\; k_i\\text{不全为0}",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "判断相关性：秩<向量个数为相关，秩=向量个数为无关。",
+      "tags": [
+        "线性相关",
+        "向量组",
+        "秩"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "线性无关",
+      "full_name": "向量组的线性无关",
+      "subject": "线性代数",
+      "category": "向量组",
+      "subcategory": "线性无关",
+      "node_type": "concept",
+      "description": "只有系数全为零时线性组合才为零向量，则向量组线性无关。",
+      "formula": "\\sum k_i\\alpha_i=0\\Rightarrow k_i=0",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "证明线性无关：设线性组合为零，推出系数全为零。",
+      "tags": [
+        "线性无关",
+        "向量组",
+        "证明"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "极大线性无关组",
+      "full_name": "向量组的极大线性无关组",
+      "subject": "线性代数",
+      "category": "向量组",
+      "subcategory": "极大无关组",
+      "node_type": "concept",
+      "description": "向量组中最大的线性无关子组，其所含向量个数等于向量组的秩。",
+      "formula": null,
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "求极大无关组：将向量按列排成矩阵，用初等行变换化行阶梯形。",
+      "tags": [
+        "极大无关组",
+        "秩",
+        "初等变换"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "向量空间",
+      "full_name": "向量空间的概念",
+      "subject": "线性代数",
+      "category": "向量组",
+      "subcategory": "向量空间",
+      "node_type": "concept",
+      "description": "向量集合关于加法和数乘运算封闭构成向量空间。",
+      "formula": null,
+      "exam_weight": 3,
+      "difficulty": 3,
+      "notes": "数二对向量空间要求较低，重点掌握基和维数。",
+      "tags": [
+        "向量空间",
+        "封闭性",
+        "定义"
+      ]
+    },
+    {
+      "id": 71,
+      "name": "基与维数",
+      "full_name": "向量空间的基与维数",
+      "subject": "线性代数",
+      "category": "向量组",
+      "subcategory": "基",
+      "node_type": "concept",
+      "description": "向量空间的基是极大线性无关组，维数是基中向量的个数。",
+      "formula": "\\dim V=|\\text{基}|",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "基不唯一但维数唯一。R^n的自然基有n个向量。",
+      "tags": [
+        "基",
+        "维数",
+        "线性无关"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "正交化",
+      "full_name": "Schmidt正交化方法",
+      "subject": "线性代数",
+      "category": "向量组",
+      "subcategory": "正交化",
+      "node_type": "method",
+      "description": "Schmidt正交化将线性无关向量组化为正交向量组，再单位化。",
+      "formula": "\\beta_i=\\alpha_i-\\sum_{j<i}\\frac{(\\alpha_i,\\beta_j)}{(\\beta_j,\\beta_j)}\\beta_j",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "应用：实对称矩阵正交对角化时先求特征向量再正交化。",
+      "tags": [
+        "Schmidt正交化",
+        "正交",
+        "单位化"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "齐次方程组",
+      "full_name": "齐次线性方程组",
+      "subject": "线性代数",
+      "category": "线性方程组",
+      "subcategory": "齐次",
+      "node_type": "concept",
+      "description": "Ax=0，有非零解当且仅当r(A)<n（未知量个数）。",
+      "formula": "Ax=0,\\; r(A)<n\\Rightarrow\\text{有非零解}",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "齐次方程组必有零解，判断关键是是否有非零解。",
+      "tags": [
+        "齐次方程组",
+        "非零解",
+        "秩"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "非齐次方程组",
+      "full_name": "非齐次线性方程组",
+      "subject": "线性代数",
+      "category": "线性方程组",
+      "subcategory": "非齐次",
+      "node_type": "concept",
+      "description": "Ax=b，有解当且仅当r(A)=r(A|b)。",
+      "formula": "Ax=b,\\; r(A)=r(A,b)\\Rightarrow\\text{有解}",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "r(A)=r(A,b)=n时唯一解；r(A)=r(A,b)<n时无穷多解；否则无解。",
+      "tags": [
+        "非齐次",
+        "增广矩阵",
+        "解的判定"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "解的结构",
+      "full_name": "线性方程组解的结构",
+      "subject": "线性代数",
+      "category": "线性方程组",
+      "subcategory": "解的结构",
+      "node_type": "theorem",
+      "description": "非齐次通解=齐次通解+非齐次特解。",
+      "formula": "x=\\bar{x}+\\sum k_i\\xi_i",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "这是最核心的定理，用于写出方程组的完整通解。",
+      "tags": [
+        "解的结构",
+        "通解",
+        "特解"
+      ]
+    },
+    {
+      "id": 76,
+      "name": "基础解系",
+      "full_name": "齐次方程组基础解系",
+      "subject": "线性代数",
+      "category": "线性方程组",
+      "subcategory": "基础解系",
+      "node_type": "concept",
+      "description": "齐次方程组的基础解系含n-r(A)个线性无关解向量。",
+      "formula": "|\\text{基础解系}|=n-r(A)",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "求基础解系：化行阶梯形，自由变量取标准值，代入求主元。",
+      "tags": [
+        "基础解系",
+        "自由变量",
+        "解空间"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "通解",
+      "full_name": "线性方程组通解",
+      "subject": "线性代数",
+      "category": "线性方程组",
+      "subcategory": "通解",
+      "node_type": "concept",
+      "description": "方程组的通解由基础解系的线性组合加特解构成。",
+      "formula": "x=x_0+k_1\\xi_1+\\cdots+k_{n-r}\\xi_{n-r}",
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "完整通解要写全：特解+基础解系的所有线性组合。",
+      "tags": [
+        "通解",
+        "基础解系",
+        "特解"
+      ]
+    },
+    {
+      "id": 78,
+      "name": "方程组判定",
+      "full_name": "线性方程组解的判定",
+      "subject": "线性代数",
+      "category": "线性方程组",
+      "subcategory": "判定",
+      "node_type": "method",
+      "description": "用秩判断方程组解的情况：无解、唯一解、无穷多解。",
+      "formula": null,
+      "exam_weight": 5,
+      "difficulty": 2,
+      "notes": "含参数方程组：分类讨论参数值使r(A)或r(A,b)变化的情况。",
+      "tags": [
+        "判定",
+        "秩",
+        "参数讨论"
+      ]
+    },
+    {
+      "id": 79,
+      "name": "特征值特征向量",
+      "full_name": "矩阵的特征值与特征向量",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": null,
+      "node_type": "chapter",
+      "description": "Ax=λx，λ为特征值，x为对应特征向量，由|λE-A|=0求解。",
+      "formula": "|\\lambda E-A|=0",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "求特征值：解特征方程；求特征向量：解(λE-A)x=0。",
+      "tags": [
+        "特征值",
+        "特征向量",
+        "特征方程"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "相似矩阵",
+      "full_name": "相似矩阵的定义与性质",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "相似",
+      "node_type": "concept",
+      "description": "A与B相似当且仅当存在可逆P使B=P逆AP，相似矩阵有相同特征值。",
+      "formula": "B=P^{-1}AP",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "相似矩阵有相同：特征多项式、特征值、迹、行列式、秩。",
+      "tags": [
+        "相似",
+        "相似不变量",
+        "可逆矩阵"
+      ]
+    },
+    {
+      "id": 81,
+      "name": "对角化条件",
+      "full_name": "矩阵可对角化的条件",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "对角化",
+      "node_type": "theorem",
+      "description": "n阶矩阵有n个线性无关特征向量当且仅当可对角化。",
+      "formula": "A\\sim\\Lambda\\iff \\text{有n个线性无关特征向量}",
+      "exam_weight": 5,
+      "difficulty": 4,
+      "notes": "k重特征值必须对应k个线性无关特征向量，否则不可对角化。",
+      "tags": [
+        "对角化",
+        "线性无关",
+        "重数"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "实对称矩阵对角化",
+      "full_name": "实对称矩阵的正交对角化",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "实对称",
+      "node_type": "theorem",
+      "description": "实对称矩阵必可正交对角化，不同特征值的特征向量相互正交。",
+      "formula": "Q^TAQ=\\Lambda,\\; Q\\text{正交}",
+      "exam_weight": 5,
+      "difficulty": 4,
+      "notes": "步骤：求特征值、求特征向量、对相同特征值Schmidt正交化、单位化。",
+      "tags": [
+        "实对称",
+        "正交",
+        "对角化"
+      ]
+    },
+    {
+      "id": 83,
+      "name": "正交相似",
+      "full_name": "正交相似变换",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "正交相似",
+      "node_type": "method",
+      "description": "用正交矩阵P使P逆AP=P^T AP=对角阵，适用于实对称矩阵。",
+      "formula": "Q^{-1}AQ=Q^TAQ=\\Lambda",
+      "exam_weight": 4,
+      "difficulty": 4,
+      "notes": "正交矩阵性质：Q^T Q=E，即Q^(-1)=Q^T。",
+      "tags": [
+        "正交相似",
+        "正交矩阵",
+        "对角化"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "特征多项式",
+      "full_name": "矩阵的特征多项式",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "特征多项式",
+      "node_type": "formula",
+      "description": "|λE-A|是λ的n次多项式，其根即为特征值。",
+      "formula": "f(\\lambda)=|\\lambda E-A|",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "n阶矩阵特征多项式为n次多项式，最多n个特征值（含重根）。",
+      "tags": [
+        "特征多项式",
+        "特征值",
+        "多项式"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "迹与行列式关系",
+      "full_name": "特征值与迹、行列式的关系",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "性质",
+      "node_type": "theorem",
+      "description": "所有特征值之和等于矩阵的迹，所有特征值之积等于行列式。",
+      "formula": "\\sum\\lambda_i=\\text{tr}(A),\\; \\prod\\lambda_i=|A|",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "常用来验算特征值计算或反求某个特征值。",
+      "tags": [
+        "迹",
+        "行列式",
+        "特征值"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "幂次矩阵计算",
+      "full_name": "利用对角化计算矩阵幂",
+      "subject": "线性代数",
+      "category": "特征值",
+      "subcategory": "应用",
+      "node_type": "method",
+      "description": "利用对角化计算A^n=P·Λ^n·P逆，简化幂次计算。",
+      "formula": "A^n=P\\Lambda^n P^{-1}",
+      "exam_weight": 4,
+      "difficulty": 4,
+      "notes": "这是对角化最重要的应用之一，Λ^n只需将对角元素取n次幂。",
+      "tags": [
+        "矩阵幂",
+        "对角化",
+        "应用"
+      ]
+    },
+    {
+      "id": 87,
+      "name": "二次型定义",
+      "full_name": "二次型的定义与矩阵表示",
+      "subject": "线性代数",
+      "category": "二次型",
+      "subcategory": null,
+      "node_type": "chapter",
+      "description": "二次型是n个变量的二次齐次多项式，可用对称矩阵表示x^T A x。",
+      "formula": "f=x^TAx,\\; A^T=A",
+      "exam_weight": 4,
+      "difficulty": 2,
+      "notes": "二次型矩阵必须是对称矩阵，混合项系数需除以2放在两侧对称位置。",
+      "tags": [
+        "二次型",
+        "对称矩阵",
+        "二次齐次"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "配方法",
+      "full_name": "配方法化二次型为标准形",
+      "subject": "线性代数",
+      "category": "二次型",
+      "subcategory": "化简",
+      "node_type": "method",
+      "description": "通过配方将二次型化为标准形，是初等变换方法的直观体现。",
+      "formula": null,
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "配方法得到的变换是可逆线性变换但不一定是正交变换。",
+      "tags": [
+        "配方法",
+        "标准形",
+        "可逆变换"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "正交变换法",
+      "full_name": "正交变换化二次型为标准形",
+      "subject": "线性代数",
+      "category": "二次型",
+      "subcategory": "化简",
+      "node_type": "method",
+      "description": "通过实对称矩阵的正交对角化将二次型化为标准形。",
+      "formula": "x=Qy,\\; f=\\sum\\lambda_i y_i^2",
+      "exam_weight": 5,
+      "difficulty": 4,
+      "notes": "正交变换保持向量长度，标准形系数就是特征值。",
+      "tags": [
+        "正交变换",
+        "实对称",
+        "标准形"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "标准形",
+      "full_name": "二次型的标准形",
+      "subject": "线性代数",
+      "category": "二次型",
+      "subcategory": "标准形",
+      "node_type": "concept",
+      "description": "只含平方项的二次型，标准形不唯一但系数符号个数由惯性定理确定。",
+      "formula": "f=\\sum d_i y_i^2",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "惯性指数（正、负、零的个数）是标准形的不变量。",
+      "tags": [
+        "标准形",
+        "惯性指数",
+        "平方项"
+      ]
+    },
+    {
+      "id": 91,
+      "name": "规范形",
+      "full_name": "二次型的规范形",
+      "subject": "线性代数",
+      "category": "二次型",
+      "subcategory": "规范形",
+      "node_type": "concept",
+      "description": "系数只有1、-1、0的标准形，规范形唯一（由惯性指数确定）。",
+      "formula": "f=y_1^2+\\cdots+y_p^2-y_{p+1}^2-\\cdots-y_{p+q}^2",
+      "exam_weight": 4,
+      "difficulty": 3,
+      "notes": "规范形由(p, q, 0)三个数唯一确定，p+q=r(A)。",
+      "tags": [
+        "规范形",
+        "惯性指数",
+        "唯一"
+      ]
+    },
+    {
+      "id": 92,
+      "name": "正定矩阵",
+      "full_name": "正定矩阵与正定二次型",
+      "subject": "线性代数",
+      "category": "二次型",
+      "subcategory": "正定",
+      "node_type": "concept",
+      "description": "二次型x^T Ax>0（x非零）则A为正定矩阵，等价于特征值全正或各阶主子式全正。",
+      "formula": "A>0\\iff\\lambda_i>0\\iff\\text{各阶主子式}>0",
+      "exam_weight": 5,
+      "difficulty": 3,
+      "notes": "判定正定：特征值法或顺序主子式法。",
+      "tags": [
+        "正定",
+        "特征值",
+        "主子式"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source_id": 1,
+      "target_id": 2,
+      "relation_type": "includes",
+      "description": "函数是极限概念的载体"
+    },
+    {
+      "source_id": 2,
+      "target_id": 3,
+      "relation_type": "prerequisite",
+      "description": "先理解极限定义再学运算法则"
+    },
+    {
+      "source_id": 2,
+      "target_id": 6,
+      "relation_type": "prerequisite",
+      "description": "极限定义为重要极限奠基"
+    },
+    {
+      "source_id": 3,
+      "target_id": 6,
+      "relation_type": "related",
+      "description": "重要极限依赖运算法则"
+    },
+    {
+      "source_id": 2,
+      "target_id": 4,
+      "relation_type": "prerequisite",
+      "description": "极限定义是夹逼定理前提"
+    },
+    {
+      "source_id": 2,
+      "target_id": 5,
+      "relation_type": "prerequisite",
+      "description": "极限定义是单调有界准则前提"
+    },
+    {
+      "source_id": 4,
+      "target_id": 3,
+      "relation_type": "related",
+      "description": "夹逼定理与运算法则配合使用"
+    },
+    {
+      "source_id": 2,
+      "target_id": 7,
+      "relation_type": "prerequisite",
+      "description": "极限定义引出无穷小概念"
+    },
+    {
+      "source_id": 6,
+      "target_id": 7,
+      "relation_type": "related",
+      "description": "重要极限提供等价无穷小"
+    },
+    {
+      "source_id": 2,
+      "target_id": 8,
+      "relation_type": "prerequisite",
+      "description": "连续性用极限定义"
+    },
+    {
+      "source_id": 8,
+      "target_id": 9,
+      "relation_type": "prerequisite",
+      "description": "连续性是间断点分类的基础"
+    },
+    {
+      "source_id": 3,
+      "target_id": 8,
+      "relation_type": "applies_to",
+      "description": "运算法则用于连续函数"
+    },
+    {
+      "source_id": 8,
+      "target_id": 10,
+      "relation_type": "prerequisite",
+      "description": "连续是可导的必要条件"
+    },
+    {
+      "source_id": 2,
+      "target_id": 10,
+      "relation_type": "prerequisite",
+      "description": "导数用极限定义"
+    },
+    {
+      "source_id": 10,
+      "target_id": 11,
+      "relation_type": "prerequisite",
+      "description": "导数定义推出求导法则"
+    },
+    {
+      "source_id": 11,
+      "target_id": 12,
+      "relation_type": "prerequisite",
+      "description": "求导法则含链式法则"
+    },
+    {
+      "source_id": 12,
+      "target_id": 13,
+      "relation_type": "prerequisite",
+      "description": "链式法则用于隐函数求导"
+    },
+    {
+      "source_id": 11,
+      "target_id": 14,
+      "relation_type": "prerequisite",
+      "description": "求导法则应用于高阶导数"
+    },
+    {
+      "source_id": 12,
+      "target_id": 14,
+      "relation_type": "related",
+      "description": "莱布尼茨公式类似链式法则"
+    },
+    {
+      "source_id": 10,
+      "target_id": 15,
+      "relation_type": "prerequisite",
+      "description": "导数定义推出微分概念"
+    },
+    {
+      "source_id": 11,
+      "target_id": 15,
+      "relation_type": "related",
+      "description": "微分基于求导法则"
+    },
+    {
+      "source_id": 10,
+      "target_id": 16,
+      "relation_type": "prerequisite",
+      "description": "导数是罗尔定理的前提"
+    },
+    {
+      "source_id": 16,
+      "target_id": 17,
+      "relation_type": "prerequisite",
+      "description": "罗尔定理推广为拉格朗日"
+    },
+    {
+      "source_id": 17,
+      "target_id": 18,
+      "relation_type": "prerequisite",
+      "description": "拉格朗日推广为柯西"
+    },
+    {
+      "source_id": 18,
+      "target_id": 19,
+      "relation_type": "prerequisite",
+      "description": "柯西中值定理证明洛必达"
+    },
+    {
+      "source_id": 19,
+      "target_id": 3,
+      "relation_type": "applies_to",
+      "description": "洛必达用于极限计算"
+    },
+    {
+      "source_id": 14,
+      "target_id": 20,
+      "relation_type": "prerequisite",
+      "description": "高阶导数用于泰勒公式"
+    },
+    {
+      "source_id": 20,
+      "target_id": 19,
+      "relation_type": "related",
+      "description": "泰勒公式可替代洛必达"
+    },
+    {
+      "source_id": 20,
+      "target_id": 3,
+      "relation_type": "applies_to",
+      "description": "泰勒公式用于极限计算"
+    },
+    {
+      "source_id": 11,
+      "target_id": 21,
+      "relation_type": "prerequisite",
+      "description": "求导判断单调性"
+    },
+    {
+      "source_id": 21,
+      "target_id": 22,
+      "relation_type": "prerequisite",
+      "description": "单调性判断极值"
+    },
+    {
+      "source_id": 22,
+      "target_id": 23,
+      "relation_type": "prerequisite",
+      "description": "极值用于求最值"
+    },
+    {
+      "source_id": 14,
+      "target_id": 24,
+      "relation_type": "prerequisite",
+      "description": "二阶导数判断凹凸性"
+    },
+    {
+      "source_id": 24,
+      "target_id": 25,
+      "relation_type": "prerequisite",
+      "description": "凹凸性变号处为拐点"
+    },
+    {
+      "source_id": 2,
+      "target_id": 26,
+      "relation_type": "prerequisite",
+      "description": "渐近线用极限定义"
+    },
+    {
+      "source_id": 11,
+      "target_id": 27,
+      "relation_type": "prerequisite",
+      "description": "求导逆运算为不定积分"
+    },
+    {
+      "source_id": 27,
+      "target_id": 28,
+      "relation_type": "includes",
+      "description": "不定积分包括换元法"
+    },
+    {
+      "source_id": 27,
+      "target_id": 29,
+      "relation_type": "includes",
+      "description": "不定积分包括分部积分"
+    },
+    {
+      "source_id": 12,
+      "target_id": 28,
+      "relation_type": "applies_to",
+      "description": "链式法则逆向为换元法"
+    },
+    {
+      "source_id": 11,
+      "target_id": 29,
+      "relation_type": "applies_to",
+      "description": "求导法则逆向为分部积分"
+    },
+    {
+      "source_id": 28,
+      "target_id": 30,
+      "relation_type": "applies_to",
+      "description": "换元法可解有理函数积分"
+    },
+    {
+      "source_id": 27,
+      "target_id": 31,
+      "relation_type": "prerequisite",
+      "description": "不定积分是定积分基础"
+    },
+    {
+      "source_id": 31,
+      "target_id": 32,
+      "relation_type": "prerequisite",
+      "description": "定积分导出N-L公式"
+    },
+    {
+      "source_id": 32,
+      "target_id": 33,
+      "relation_type": "related",
+      "description": "N-L公式与定积分性质配合"
+    },
+    {
+      "source_id": 31,
+      "target_id": 34,
+      "relation_type": "includes",
+      "description": "定积分含变上限积分"
+    },
+    {
+      "source_id": 34,
+      "target_id": 32,
+      "relation_type": "related",
+      "description": "变上限积分是原函数"
+    },
+    {
+      "source_id": 31,
+      "target_id": 35,
+      "relation_type": "prerequisite",
+      "description": "定积分推广为反常积分"
+    },
+    {
+      "source_id": 2,
+      "target_id": 35,
+      "relation_type": "applies_to",
+      "description": "极限定义反常积分"
+    },
+    {
+      "source_id": 32,
+      "target_id": 35,
+      "relation_type": "applies_to",
+      "description": "N-L公式计算反常积分"
+    },
+    {
+      "source_id": 10,
+      "target_id": 36,
+      "relation_type": "prerequisite",
+      "description": "导数推广为偏导数"
+    },
+    {
+      "source_id": 15,
+      "target_id": 37,
+      "relation_type": "prerequisite",
+      "description": "微分推广为全微分"
+    },
+    {
+      "source_id": 36,
+      "target_id": 37,
+      "relation_type": "prerequisite",
+      "description": "偏导数存在是可微必要条件"
+    },
+    {
+      "source_id": 12,
+      "target_id": 38,
+      "relation_type": "prerequisite",
+      "description": "链式法则推广为多元链式"
+    },
+    {
+      "source_id": 38,
+      "target_id": 39,
+      "relation_type": "prerequisite",
+      "description": "多元链式用于隐函数定理"
+    },
+    {
+      "source_id": 13,
+      "target_id": 39,
+      "relation_type": "related",
+      "description": "一元隐函数推广为多元"
+    },
+    {
+      "source_id": 36,
+      "target_id": 40,
+      "relation_type": "prerequisite",
+      "description": "偏导数判断二元极值"
+    },
+    {
+      "source_id": 22,
+      "target_id": 40,
+      "relation_type": "prerequisite",
+      "description": "极值推广为二元极值"
+    },
+    {
+      "source_id": 40,
+      "target_id": 41,
+      "relation_type": "prerequisite",
+      "description": "无条件极值推广为条件极值"
+    },
+    {
+      "source_id": 31,
+      "target_id": 42,
+      "relation_type": "prerequisite",
+      "description": "定积分推广为二重积分"
+    },
+    {
+      "source_id": 42,
+      "target_id": 43,
+      "relation_type": "includes",
+      "description": "二重积分含积分换序"
+    },
+    {
+      "source_id": 42,
+      "target_id": 44,
+      "relation_type": "includes",
+      "description": "二重积分含极坐标变换"
+    },
+    {
+      "source_id": 28,
+      "target_id": 44,
+      "relation_type": "related",
+      "description": "换元法推广为极坐标变换"
+    },
+    {
+      "source_id": 31,
+      "target_id": 45,
+      "relation_type": "applies_to",
+      "description": "定积分求弧长"
+    },
+    {
+      "source_id": 32,
+      "target_id": 45,
+      "relation_type": "applies_to",
+      "description": "N-L公式计算弧长"
+    },
+    {
+      "source_id": 27,
+      "target_id": 46,
+      "relation_type": "prerequisite",
+      "description": "积分求解可分离变量方程"
+    },
+    {
+      "source_id": 46,
+      "target_id": 47,
+      "relation_type": "prerequisite",
+      "description": "可分离变量推广为一阶线性"
+    },
+    {
+      "source_id": 47,
+      "target_id": 48,
+      "relation_type": "prerequisite",
+      "description": "一阶线性推广为伯努利方程"
+    },
+    {
+      "source_id": 11,
+      "target_id": 49,
+      "relation_type": "prerequisite",
+      "description": "求导推出二阶齐次方程"
+    },
+    {
+      "source_id": 49,
+      "target_id": 50,
+      "relation_type": "prerequisite",
+      "description": "齐次推广为非齐次"
+    },
+    {
+      "source_id": 49,
+      "target_id": 51,
+      "relation_type": "includes",
+      "description": "二阶齐次用特征方程法"
+    },
+    {
+      "source_id": 50,
+      "target_id": 51,
+      "relation_type": "includes",
+      "description": "二阶非齐次用特征方程法"
+    },
+    {
+      "source_id": 51,
+      "target_id": 52,
+      "relation_type": "applies_to",
+      "description": "特征方程法解欧拉方程"
+    },
+    {
+      "source_id": 37,
+      "target_id": 53,
+      "relation_type": "prerequisite",
+      "description": "全微分推出全微分方程"
+    },
+    {
+      "source_id": 53,
+      "target_id": 54,
+      "relation_type": "related",
+      "description": "非全微分方程用积分因子"
+    },
+    {
+      "source_id": 46,
+      "target_id": 55,
+      "relation_type": "related",
+      "description": "存在唯一性理论"
+    },
+    {
+      "source_id": 56,
+      "target_id": 57,
+      "relation_type": "prerequisite",
+      "description": "行列式定义推出性质"
+    },
+    {
+      "source_id": 57,
+      "target_id": 58,
+      "relation_type": "prerequisite",
+      "description": "性质推出展开定理"
+    },
+    {
+      "source_id": 56,
+      "target_id": 59,
+      "relation_type": "prerequisite",
+      "description": "行列式用于克莱姆法则"
+    },
+    {
+      "source_id": 58,
+      "target_id": 59,
+      "relation_type": "applies_to",
+      "description": "展开定理计算克莱姆分子"
+    },
+    {
+      "source_id": 60,
+      "target_id": 61,
+      "relation_type": "prerequisite",
+      "description": "矩阵运算推出逆矩阵"
+    },
+    {
+      "source_id": 56,
+      "target_id": 61,
+      "relation_type": "prerequisite",
+      "description": "行列式判断可逆性"
+    },
+    {
+      "source_id": 60,
+      "target_id": 62,
+      "relation_type": "prerequisite",
+      "description": "矩阵运算含初等变换"
+    },
+    {
+      "source_id": 62,
+      "target_id": 61,
+      "relation_type": "applies_to",
+      "description": "初等变换求逆矩阵"
+    },
+    {
+      "source_id": 62,
+      "target_id": 63,
+      "relation_type": "prerequisite",
+      "description": "初等变换求矩阵秩"
+    },
+    {
+      "source_id": 60,
+      "target_id": 64,
+      "relation_type": "includes",
+      "description": "矩阵运算含分块矩阵"
+    },
+    {
+      "source_id": 61,
+      "target_id": 65,
+      "relation_type": "related",
+      "description": "伴随矩阵求逆"
+    },
+    {
+      "source_id": 56,
+      "target_id": 65,
+      "relation_type": "prerequisite",
+      "description": "行列式与伴随矩阵关系"
+    },
+    {
+      "source_id": 61,
+      "target_id": 66,
+      "relation_type": "prerequisite",
+      "description": "逆矩阵解矩阵方程"
+    },
+    {
+      "source_id": 60,
+      "target_id": 67,
+      "relation_type": "prerequisite",
+      "description": "矩阵运算推出向量线性组合"
+    },
+    {
+      "source_id": 67,
+      "target_id": 68,
+      "relation_type": "related",
+      "description": "线性相关与线性无关对偶"
+    },
+    {
+      "source_id": 63,
+      "target_id": 67,
+      "relation_type": "prerequisite",
+      "description": "秩判断线性相关性"
+    },
+    {
+      "source_id": 68,
+      "target_id": 69,
+      "relation_type": "prerequisite",
+      "description": "线性无关推出极大无关组"
+    },
+    {
+      "source_id": 63,
+      "target_id": 69,
+      "relation_type": "related",
+      "description": "极大无关组的向量数等于秩"
+    },
+    {
+      "source_id": 67,
+      "target_id": 70,
+      "relation_type": "prerequisite",
+      "description": "向量运算构成向量空间"
+    },
+    {
+      "source_id": 69,
+      "target_id": 71,
+      "relation_type": "prerequisite",
+      "description": "极大无关组即为基"
+    },
+    {
+      "source_id": 68,
+      "target_id": 72,
+      "relation_type": "prerequisite",
+      "description": "线性无关向量组正交化"
+    },
+    {
+      "source_id": 60,
+      "target_id": 73,
+      "relation_type": "prerequisite",
+      "description": "矩阵表示齐次方程组"
+    },
+    {
+      "source_id": 63,
+      "target_id": 73,
+      "relation_type": "prerequisite",
+      "description": "秩判断齐次方程组解"
+    },
+    {
+      "source_id": 73,
+      "target_id": 74,
+      "relation_type": "prerequisite",
+      "description": "齐次推广为非齐次"
+    },
+    {
+      "source_id": 63,
+      "target_id": 74,
+      "relation_type": "prerequisite",
+      "description": "秩判断非齐次方程组解"
+    },
+    {
+      "source_id": 73,
+      "target_id": 75,
+      "relation_type": "prerequisite",
+      "description": "齐次通解是解的结构一部分"
+    },
+    {
+      "source_id": 74,
+      "target_id": 75,
+      "relation_type": "prerequisite",
+      "description": "非齐次解结构"
+    },
+    {
+      "source_id": 73,
+      "target_id": 76,
+      "relation_type": "prerequisite",
+      "description": "齐次方程组基础解系"
+    },
+    {
+      "source_id": 68,
+      "target_id": 76,
+      "relation_type": "prerequisite",
+      "description": "基础解系是线性无关的"
+    },
+    {
+      "source_id": 75,
+      "target_id": 77,
+      "relation_type": "prerequisite",
+      "description": "解的结构推出通解"
+    },
+    {
+      "source_id": 76,
+      "target_id": 77,
+      "relation_type": "prerequisite",
+      "description": "基础解系构成通解"
+    },
+    {
+      "source_id": 63,
+      "target_id": 78,
+      "relation_type": "prerequisite",
+      "description": "秩用于方程组判定"
+    },
+    {
+      "source_id": 59,
+      "target_id": 78,
+      "relation_type": "related",
+      "description": "克莱姆法则是特殊情形"
+    },
+    {
+      "source_id": 56,
+      "target_id": 79,
+      "relation_type": "prerequisite",
+      "description": "行列式求特征值"
+    },
+    {
+      "source_id": 73,
+      "target_id": 79,
+      "relation_type": "prerequisite",
+      "description": "齐次方程组求特征向量"
+    },
+    {
+      "source_id": 79,
+      "target_id": 80,
+      "relation_type": "prerequisite",
+      "description": "特征值是相似不变量"
+    },
+    {
+      "source_id": 61,
+      "target_id": 80,
+      "relation_type": "prerequisite",
+      "description": "相似要求P可逆"
+    },
+    {
+      "source_id": 79,
+      "target_id": 81,
+      "relation_type": "prerequisite",
+      "description": "特征值和特征向量决定可对角化性"
+    },
+    {
+      "source_id": 68,
+      "target_id": 81,
+      "relation_type": "prerequisite",
+      "description": "n个线性无关特征向量"
+    },
+    {
+      "source_id": 80,
+      "target_id": 81,
+      "relation_type": "prerequisite",
+      "description": "对角化是特殊相似"
+    },
+    {
+      "source_id": 81,
+      "target_id": 82,
+      "relation_type": "prerequisite",
+      "description": "实对称矩阵可对角化"
+    },
+    {
+      "source_id": 72,
+      "target_id": 82,
+      "relation_type": "applies_to",
+      "description": "正交化用于实对称对角化"
+    },
+    {
+      "source_id": 82,
+      "target_id": 83,
+      "relation_type": "includes",
+      "description": "正交相似是特殊对角化"
+    },
+    {
+      "source_id": 79,
+      "target_id": 84,
+      "relation_type": "prerequisite",
+      "description": "特征值来自特征多项式"
+    },
+    {
+      "source_id": 56,
+      "target_id": 84,
+      "relation_type": "prerequisite",
+      "description": "特征多项式是行列式"
+    },
+    {
+      "source_id": 79,
+      "target_id": 85,
+      "relation_type": "prerequisite",
+      "description": "特征值决定迹与行列式"
+    },
+    {
+      "source_id": 81,
+      "target_id": 86,
+      "relation_type": "applies_to",
+      "description": "对角化计算矩阵幂"
+    },
+    {
+      "source_id": 80,
+      "target_id": 86,
+      "relation_type": "prerequisite",
+      "description": "相似矩阵幂次简化"
+    },
+    {
+      "source_id": 60,
+      "target_id": 87,
+      "relation_type": "prerequisite",
+      "description": "对称矩阵表示二次型"
+    },
+    {
+      "source_id": 87,
+      "target_id": 88,
+      "relation_type": "prerequisite",
+      "description": "二次型化为标准形"
+    },
+    {
+      "source_id": 82,
+      "target_id": 89,
+      "relation_type": "prerequisite",
+      "description": "实对称对角化即正交变换法"
+    },
+    {
+      "source_id": 72,
+      "target_id": 89,
+      "relation_type": "applies_to",
+      "description": "正交化用于正交变换"
+    },
+    {
+      "source_id": 88,
+      "target_id": 90,
+      "relation_type": "prerequisite",
+      "description": "配方法得到标准形"
+    },
+    {
+      "source_id": 89,
+      "target_id": 90,
+      "relation_type": "prerequisite",
+      "description": "正交变换得到标准形"
+    },
+    {
+      "source_id": 90,
+      "target_id": 91,
+      "relation_type": "prerequisite",
+      "description": "标准形推出规范形"
+    },
+    {
+      "source_id": 79,
+      "target_id": 92,
+      "relation_type": "prerequisite",
+      "description": "特征值判断正定"
+    },
+    {
+      "source_id": 90,
+      "target_id": 92,
+      "relation_type": "related",
+      "description": "标准形系数决定正定性"
+    },
+    {
+      "source_id": 56,
+      "target_id": 92,
+      "relation_type": "prerequisite",
+      "description": "主子式判断正定"
+    }
+  ]
+}
